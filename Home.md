@@ -3,6 +3,7 @@
 - Make all components functional
 - Componentize into subcomponents
 - Data via reducers (gitignore)
+- Improve portfolio expand UX
 
 ### Optional-ish
 - Component level scss
