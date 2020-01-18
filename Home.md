@@ -3,6 +3,9 @@
 - Make all components functional
 - Componentize into subcomponents
 - Data via reducers (Josh)
+- Browser meta data
+  - https://github.com/kodyl/react-document-meta
+  - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
 - Deploy (Josh)
   - https://create-react-app.dev/docs/deployment
