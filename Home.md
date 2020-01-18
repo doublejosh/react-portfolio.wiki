@@ -1,20 +1,20 @@
-- Merge repo with create-react-app (Alex)
-- Implement TypeScript (Alex)
+- Merge repo with create-react-app **(Alex)**
+- Implement TypeScript **(Alex)**
 - Make all components functional
 - Componentize into subcomponents
-- Data via reducers (Josh)
+- Data via reducers **(Josh)**
 - Browser meta data
   - https://github.com/kodyl/react-document-meta
   - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
-- Deploy (Josh)
+- Deploy **(Josh)**
   - https://create-react-app.dev/docs/deployment
 
 ### Optional-ish
-- Component level scss (Josh)
+- Component level scss **(Josh)**
 - Hinting and linting
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
-- Add/configure storybook (Alex)
-- Convert to Bootstrap components vs classes (Josh)
-- External content management (Josh)
+- Add/configure storybook **(Alex)**
+- Convert to Bootstrap components vs classes **(Josh)**
+- External content management **(Josh)**
