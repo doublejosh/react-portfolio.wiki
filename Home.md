@@ -1,7 +1,7 @@
 - Merge repo with create-react-app **(Alex)**
 - Implement TypeScript **(Alex)**
-- Make all components functional
-- Componentize into subcomponents
+- Make all components functional **(started)**
+- Componentize into subcomponents **(started)**
 - Data via reducers **(Josh)**
 - Browser meta data
   - https://github.com/kodyl/react-document-meta
