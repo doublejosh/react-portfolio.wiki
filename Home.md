@@ -12,6 +12,7 @@
 
 ### Optional-ish
 - Component level scss **(Josh)**
+- Dependency managed for style layer libraries
 - Hinting and linting
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
