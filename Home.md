@@ -1,18 +1,12 @@
 Forked, modernizing underway...
 
-- Merge repo with create-react-app **(Alex)**
-- Implement TypeScript **(Alex)**
-- Hinting and linting **(Alex, started)**
-- ~~Make all components functional~~
-- ~~Break into subcomponents~~
-- ~~Data via reducers~~
-- ~~Browser meta data~~
-- ~~Component level scss~~
-- ~~Deploy~~
+- Merge repo with create-react-app
+- Implement TypeScript
 - Improve portfolio expand UX
 
 ### Optional-ish
-- Replace jQuery
+- More hinting and linting
+- Replace jQuery (nav + scrolling)
 - Dependency managed for style layer libraries
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
