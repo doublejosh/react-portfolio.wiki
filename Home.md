@@ -4,8 +4,8 @@ Forked, modernizing underway...
 - Implement TypeScript **(Alex)**
 - ~~Make all components functional~~
 - ~~Break into subcomponents~~
-- Data via reducers **(Josh)**
-- Browser meta data **(Josh started)**
+- Data via reducers **(Josh, started)**
+- Browser meta data **(Josh, started)**
   - https://github.com/kodyl/react-document-meta
   - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
