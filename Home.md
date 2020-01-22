@@ -3,7 +3,7 @@
 - Make all components functional **(started)**
 - Componentize into subcomponents **(started)**
 - Data via reducers **(Josh)**
-- Browser meta data
+- Browser meta data **(Josh started)**
   - https://github.com/kodyl/react-document-meta
   - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
