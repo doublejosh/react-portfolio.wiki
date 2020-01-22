@@ -10,7 +10,6 @@ Forked, modernizing underway...
 - ~~Component level scss~~
 - ~~Deploy~~
 - Improve portfolio expand UX
-- Dynamic content instructions **(Josh)**
 
 ### Optional-ish
 - Replace jQuery
@@ -20,3 +19,4 @@ Forked, modernizing underway...
 - Add/configure storybook **(Alex)**
 - Convert to Bootstrap components vs classes **(Josh)**
 - External content management **(Josh)**
+- Better personal data file setup
