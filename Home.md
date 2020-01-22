@@ -7,13 +7,13 @@
   - https://github.com/kodyl/react-document-meta
   - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
+- Hinting and linting **(Alex)**
+- Component level scss **(Josh started)**
 - Deploy **(Josh)**
   - https://create-react-app.dev/docs/deployment
 
 ### Optional-ish
-- Component level scss **(Josh)**
 - Dependency managed for style layer libraries
-- Hinting and linting
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
 - Add/configure storybook **(Alex)**
