@@ -1,3 +1,5 @@
+Forked, modernizing underway...
+
 - Merge repo with create-react-app **(Alex)**
 - Implement TypeScript **(Alex)**
 - Make all components functional **(started)**
@@ -13,6 +15,7 @@
   - https://create-react-app.dev/docs/deployment
 
 ### Optional-ish
+- Replace jQuery
 - Dependency managed for style layer libraries
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
