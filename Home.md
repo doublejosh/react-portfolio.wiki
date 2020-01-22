@@ -1,6 +1,6 @@
 ## TODO List
 
-- Merge repo with create-react-app
+- Confirm/merge with most current create-react-app
 - Implement TypeScript
 - Improve portfolio expand UX
 
