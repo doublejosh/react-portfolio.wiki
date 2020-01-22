@@ -10,7 +10,7 @@ Forked, modernizing underway...
   - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
 - Hinting and linting **(Alex)**
-- Component level scss **(Josh started)**
+- ~~Component level scss~~
 - Deploy **(Josh)**
   - https://create-react-app.dev/docs/deployment
 
