@@ -5,7 +5,7 @@ Forked, modernizing underway...
 - ~~Make all components functional~~
 - ~~Break into subcomponents~~
 - Data via reducers **(Josh, started)**
-- Browser meta data **(Josh, started)**
+- ~~Browser meta data~~
 - Improve portfolio expand UX
 - Hinting and linting **(Alex)**
 - ~~Component level scss~~
