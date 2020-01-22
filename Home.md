@@ -6,8 +6,6 @@ Forked, modernizing underway...
 - ~~Break into subcomponents~~
 - Data via reducers **(Josh, started)**
 - Browser meta data **(Josh, started)**
-  - https://github.com/kodyl/react-document-meta
-  - https://github.com/gaearon/react-document-title
 - Improve portfolio expand UX
 - Hinting and linting **(Alex)**
 - ~~Component level scss~~
