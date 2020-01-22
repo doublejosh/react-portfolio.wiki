@@ -2,14 +2,14 @@ Forked, modernizing underway...
 
 - Merge repo with create-react-app **(Alex)**
 - Implement TypeScript **(Alex)**
+- Hinting and linting **(Alex, started)**
 - ~~Make all components functional~~
 - ~~Break into subcomponents~~
 - ~~Data via reducers~~
 - ~~Browser meta data~~
-- Improve portfolio expand UX
-- Hinting and linting **(Alex)**
 - ~~Component level scss~~
 - ~~Deploy~~
+- Improve portfolio expand UX
 - Dynamic content instructions **(Josh)**
 
 ### Optional-ish
