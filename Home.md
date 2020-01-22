@@ -9,8 +9,7 @@ Forked, modernizing underway...
 - Improve portfolio expand UX
 - Hinting and linting **(Alex)**
 - ~~Component level scss~~
-- Deploy **(Josh)**
-  - https://create-react-app.dev/docs/deployment
+- ~~Deploy~~
 
 ### Optional-ish
 - Replace jQuery
