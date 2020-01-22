@@ -2,7 +2,7 @@ Forked, modernizing underway...
 
 - Merge repo with create-react-app **(Alex)**
 - Implement TypeScript **(Alex)**
-- Make all components functional **(started)**
+- ~~Make all components functional~~
 - Componentize into subcomponents **(started)**
 - Data via reducers **(Josh)**
 - Browser meta data **(Josh started)**
