@@ -1,10 +1,10 @@
-Forked, modernizing underway...
+## TODO List
 
 - Merge repo with create-react-app
 - Implement TypeScript
 - Improve portfolio expand UX
 
-### Optional-ish
+### Optional-ish Tasks
 - More hinting and linting
 - Replace jQuery (nav + scrolling)
 - Dependency managed for style layer libraries
