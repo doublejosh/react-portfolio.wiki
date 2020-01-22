@@ -3,7 +3,7 @@ Forked, modernizing underway...
 - Merge repo with create-react-app **(Alex)**
 - Implement TypeScript **(Alex)**
 - ~~Make all components functional~~
-- Componentize into subcomponents **(started)**
+- ~Break into subcomponents~~
 - Data via reducers **(Josh)**
 - Browser meta data **(Josh started)**
   - https://github.com/kodyl/react-document-meta
