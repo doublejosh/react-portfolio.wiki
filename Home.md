@@ -4,12 +4,13 @@ Forked, modernizing underway...
 - Implement TypeScript **(Alex)**
 - ~~Make all components functional~~
 - ~~Break into subcomponents~~
-- Data via reducers **(Josh, started)**
+- ~~Data via reducers~~
 - ~~Browser meta data~~
 - Improve portfolio expand UX
 - Hinting and linting **(Alex)**
 - ~~Component level scss~~
 - ~~Deploy~~
+- Dynamic content instructions **(Josh)**
 
 ### Optional-ish
 - Replace jQuery
