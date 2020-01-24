@@ -2,12 +2,12 @@
 
 - Confirm/merge with most current create-react-app
 - Implement TypeScript
-- Improve portfolio expand UX
-- Convert to Bootstrap components vs classes
-- Proper dependency managed style layer
+- Improve portfolio expand UX **(started)**
+- Convert to Bootstrap components vs classes**(started)**
+- Proper dependency managed style layer**(started)**
+- Hinting and linting **(started)**
 
 ### Optional-ish Tasks
-- More hinting and linting
 - Replace jQuery (nav + scrolling)
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
