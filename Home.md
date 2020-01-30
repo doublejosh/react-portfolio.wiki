@@ -1,11 +1,11 @@
 ## TODO List
 
-- Confirm/merge with most current create-react-app
-- Implement TypeScript
+X Confirm/merge with most current create-react-app
+X Implement TypeScript
 - Improve portfolio expand UX
 - Convert to Bootstrap components vs classes
 - Proper dependency managed style layer
-- Hinting and linting
+X Hinting and linting
 
 ### Optional-ish Tasks
 - Replace jQuery (nav + scrolling)
