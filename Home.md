@@ -8,7 +8,7 @@
 - (X) Hinting and linting
 
 ### Optional-ish Tasks
-- Replace jQuery (nav + scrolling)
+- Use state for nav behavior
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
 - Add/configure storybook **(Alex)**
