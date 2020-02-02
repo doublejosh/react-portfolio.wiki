@@ -13,3 +13,4 @@
 - Add/configure storybook **(Alex)**
 - External content management **(Josh)**
 - Better personal data file setup
+- More content per project
