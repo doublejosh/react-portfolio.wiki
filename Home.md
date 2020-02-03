@@ -1,9 +1,8 @@
 ## TODO List
 
 - [X] Confirm/merge with most current create-react-app
-- [X] Implement TypeScript - [Issue](https://github.com/doublejosh/react-portfolio/issues/1)
-- [X] Use Bootstrap Navbar components - [Pull Request](https://github.com/doublejosh/react-portfolio/pull/2)
-- [ ] Dependency manage icon fonts
+- [ ] Finalize TypeScript everywhere - [Issue](https://github.com/doublejosh/react-portfolio/issues/1)
+- [ ] Use layout components everywhere
 
 ### Optional-ish Tasks
 - Use state for nav behavior
