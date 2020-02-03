@@ -1,9 +1,8 @@
 ## TODO List
 
-- [X] Confirm/merge with most current create-react-app
-- [ ] TypeScript for react-images [Issue](https://github.com/doublejosh/react-portfolio/issues/1)
+- Confirm/merge with most current create-react-app
 
-### Optional-ish Tasks
+### Optional Tasks
 - Use state for nav behavior
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
