@@ -1,8 +1,7 @@
 ## TODO List
 
 - [X] Confirm/merge with most current create-react-app
-- [ ] Finalize TypeScript everywhere - [Issue](https://github.com/doublejosh/react-portfolio/issues/1)
-- [ ] Use layout components everywhere
+- [ ] TypeScript for react-images [Issue](https://github.com/doublejosh/react-portfolio/issues/1)
 
 ### Optional-ish Tasks
 - Use state for nav behavior
