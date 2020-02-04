@@ -2,8 +2,7 @@
 
 - Confirm/merge with most current create-react-app
 - Use state for nav behavior
-- Create test(s)
-  - https://create-react-app.dev/docs/running-tests
+- Create tests
 - Add/configure storybook **(Alex)**
 - Better personal data file setup
 - More content per project
