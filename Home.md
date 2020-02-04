@@ -7,6 +7,6 @@
 - Create test(s)
   - https://create-react-app.dev/docs/running-tests
 - Add/configure storybook **(Alex)**
-- External content management **(Josh)**
 - Better personal data file setup
 - More content per project
+- External content management **(Josh)**
